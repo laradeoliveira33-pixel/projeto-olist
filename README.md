@@ -2,7 +2,7 @@
 
 ## Visão Geral
 
-O Projeto Olis é uma iniciativa de desenvolvimento de uma plataforma de análise de dados para e-commerce utilizando a base pública da Olist.
+O Projeto Olist é uma iniciativa de desenvolvimento de uma plataforma de análise de dados para e-commerce utilizando a base pública da Olist.
 
 O objetivo é evoluir gradualmente de uma análise exploratória de dados para uma solução mais completa, incorporando modelagem analítica, automação de processos, visualização de indicadores e, futuramente, uma aplicação para consulta e monitoramento de métricas de negócio.
 
@@ -13,10 +13,34 @@ O projeto foi estruturado em fases para permitir entregas incrementais e facilit
 ## Objetivos
 
 - Compreender e modelar os dados da Olist.
-- Desenvolver habilidades em análise de dados e business intelligence.
+- Desenvolver habilidades em análise de dados e Business Intelligence.
 - Construir uma camada analítica voltada para tomada de decisão.
 - Criar dashboards e indicadores de negócio.
 - Evoluir para uma aplicação de consulta e visualização de métricas.
+
+---
+
+## Métricas de Negócio (Planejadas)
+
+- GMV (Gross Merchandise Volume)
+- Receita por pedido
+- Ticket médio
+- Prazo médio de entrega
+- Taxa de atraso
+- Taxa de cancelamento
+- Avaliação média dos pedidos
+- Retenção de clientes
+
+---
+
+## Perguntas de Negócio
+
+- Como as vendas evoluem ao longo do tempo?
+- Quais categorias geram maior faturamento?
+- Quais estados possuem maior volume de pedidos?
+- Qual o prazo médio de entrega?
+- Quais vendedores apresentam melhor desempenho?
+- Existe relação entre atraso na entrega e avaliação do cliente?
 
 ---
 
@@ -42,26 +66,26 @@ https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 
 ### Fase 1 — Entendimento dos Dados
 
-Objetivo: compreender a estrutura do dataset e seus relacionamentos.
+**Objetivo:** compreender a estrutura do dataset e seus relacionamentos.
 
-Status: 🚧 Em andamento
+**Status:** 🚧 Em andamento (Fase 1)
 
-Entregáveis:
+**Entregáveis:**
 
 - [x] Configuração do ambiente
 - [x] Importação dos datasets
 - [x] Identificação de chaves
 - [x] Mapeamento de relacionamentos
-- [ ] Dicionário de dados
-- [ ] Análise de qualidade dos dados
+- [x] Dicionário de dados
+- [x] Análise de qualidade dos dados
 
 ---
 
 ### Fase 2 — Análise Exploratória (EDA)
 
-Objetivo: identificar padrões, tendências e oportunidades de análise.
+**Objetivo:** identificar padrões, tendências e oportunidades de análise.
 
-Entregáveis:
+**Entregáveis:**
 
 - [ ] Estatísticas descritivas
 - [ ] Tratamento de valores ausentes
@@ -76,9 +100,9 @@ Entregáveis:
 
 ### Fase 3 — Camada Analítica
 
-Objetivo: transformar os dados em um modelo preparado para consumo analítico.
+**Objetivo:** transformar os dados em um modelo preparado para consumo analítico.
 
-Entregáveis:
+**Entregáveis:**
 
 - [ ] Modelo dimensional
 - [ ] Tabela fato
@@ -90,27 +114,27 @@ Entregáveis:
 
 ### Fase 4 — Dashboard
 
-Objetivo: disponibilizar os indicadores de forma visual e intuitiva.
+**Objetivo:** disponibilizar os indicadores de forma visual e intuitiva.
 
-Entregáveis:
+**Entregáveis:**
 
 - [ ] Dashboard executivo
 - [ ] Dashboard comercial
 - [ ] Dashboard logístico
 - [ ] Painel de acompanhamento de KPIs
 
-Tecnologias previstas:
+**Tecnologias previstas:**
 
 - Power BI
 - Streamlit
 
 ---
 
-### Fase 5 — Plataforma Olis (opcional/projeto futuro)
+### Fase 5 — Plataforma Olist (opcional/projeto futuro)
 
-Objetivo: disponibilizar os resultados através de uma aplicação própria.
+**Objetivo:** disponibilizar os resultados através de uma aplicação própria.
 
-Entregáveis previstos:
+**Entregáveis previstos:**
 
 - [ ] Integração com banco de dados
 - [ ] API para consultas
@@ -123,22 +147,22 @@ Entregáveis previstos:
 ## Estrutura do Projeto
 
 ```text
-Projeto_Olis/
+Projeto_Olist/
 │
 ├── data/
-│
-├── notebooks/
-│   ├── analise_olist.ipynb
-│
-├── images/
-│
-├── outputs/
-│
 ├── docs/
-│
+    └── dicionario_docs.md
+├── images/
+├── notebooks/
+│   └── 01_entendimento_dados.ipynb
+├── outputs/
+├── sql/
+├── src/
+    └── carregar_dados.py
+    └── metricas.py
+├── README.md
 ├── requirements.txt
-│
-└── README.md
+└── .gitignore
 ```
 
 ---
@@ -165,11 +189,18 @@ Projeto_Olis/
 
 ## Status Atual
 
-Fase atual: **Entendimento dos Dados**
+**Fase atual:** Transição para Fase 2 — Análise Exploratória (EDA)
 
-Próximo marco:
+**Concluído:**
+- Configuração do ambiente
+- Entendimento da estrutura dos dados
+- Identificação das chaves
+- Mapeamento dos relacionamentos
+- Dicionário de dados
+- Avaliação da qualidade dos dados
 
-➡️ Concluir a documentação do modelo de dados e iniciar a Análise Exploratória.
+**Próximo marco:**
+➡️ Implementar a Análise Exploratória e responder às primeiras perguntas de negócio.
 
 ---
 
@@ -188,5 +219,4 @@ Este projeto também funciona como um registro da evolução técnica ao longo d
 
 ## Autor
 
-Desenvolvido por **LARA DE OLIVEIRA FERREIRA**.
-
+Desenvolvido por **Lara de Oliveira Ferreira**.
